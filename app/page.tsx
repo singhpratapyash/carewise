@@ -1,4 +1,4 @@
-const whatsappLink = "https://wa.me/8707450411?text=Hello%20Carewise%2C%20I%27d%20like%20to%20know%20more%20about%20your%20support%20services.";
+const whatsappLink = "https://wa.me/+918707450411?text=Hello%20Carewise%2C%20I%27d%20like%20to%20know%20more%20about%20your%20support%20services.";
 
 const services = [
   { icon: "✦", title: "Everyday errands", text: "A helping hand for shopping, paperwork, appointments, and the little tasks that add up." },
