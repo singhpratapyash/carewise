@@ -1,5 +1,5 @@
 import Image from "next/image";
-import elderCare from "../ElderCarePng.jpg";
+import elderCare from "../newPng.jpg";
 
 const whatsappLink = "https://wa.me/+918707450411?text=Hello%20Carewise%2C%20I%27d%20like%20to%20know%20more%20about%20your%20support%20services.";
 
@@ -38,7 +38,7 @@ export default function Home() {
         <Image
           className="hero-art"
           src={elderCare}
-          alt="Caregivers helping older adults with mobility, meals and companionship"
+          alt="They held our hands. Now it's our turn. Turn compassion into a career in elderly care."
           sizes="(max-width: 800px) 100vw, 535px"
           priority
         />
