@@ -1,3 +1,6 @@
+import Image from "next/image";
+import elderCare from "../ElderCarePng.jpg";
+
 const whatsappLink = "https://wa.me/+918707450411?text=Hello%20Carewise%2C%20I%27d%20like%20to%20know%20more%20about%20your%20support%20services.";
 
 const services = [
@@ -32,14 +35,13 @@ export default function Home() {
           </div>
           <div className="trust-line"><span className="avatars"><span>R</span><span>S</span><span>A</span></span><span>Thoughtful support, one visit at a time</span></div>
         </div>
-        <div className="hero-art" aria-label="An illustration of a caregiver and older adult">
-          <div className="sun" />
-          <div className="art-card art-card-top"><span className="heart">♥</span><span>Care, on your terms</span></div>
-          <div className="person person-elder"><span className="head" /><span className="hair" /><span className="body" /><span className="arm" /><span className="leg left" /><span className="leg right" /></div>
-          <div className="person person-helper"><span className="head" /><span className="hair" /><span className="body" /><span className="arm" /><span className="leg left" /><span className="leg right" /></div>
-          <div className="plant"><span className="leaf leaf-one" /><span className="leaf leaf-two" /><span className="leaf leaf-three" /><span className="pot" /></div>
-          <div className="art-card art-card-bottom"><span className="check">✓</span><span>Here when it matters</span></div>
-        </div>
+        <Image
+          className="hero-art"
+          src={elderCare}
+          alt="Caregivers helping older adults with mobility, meals and companionship"
+          sizes="(max-width: 800px) 100vw, 535px"
+          priority
+        />
       </section>
 
       <section className="intro-band">
