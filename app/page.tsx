@@ -57,7 +57,7 @@ export default function Home() {
 
       <section className="contact shell" id="contact"><div className="contact-card"><div><p className="eyebrow light">Let’s make life a little easier</p><h2>Have a question?<br /><em>We’re here to listen.</em></h2><p>Reach out for a no-pressure conversation about how Carewise can support you or someone you love.</p></div><div className="contact-actions"><a className="button button-light" href={whatsappLink} target="_blank" rel="noreferrer"><span className="wa">◉</span> WhatsApp us</a><a className="contact-phone" href="tel:+918707450411">or call +91 87074 50411 <span>↗</span></a></div></div></section>
 
-      <footer className="footer shell"><a className="brand" href="#top"><span className="brand-mark">cw</span><span>carewise</span></a><span>Support that feels like family.</span><span>© 2024 Carewise</span></footer>
+      <footer className="footer shell"><a className="brand" href="#top"><span className="brand-mark">cw</span><span>carewise</span></a><span>Support that feels like family.</span><span>© 2026 Carewise</span></footer>
     </main>
   );
 }
